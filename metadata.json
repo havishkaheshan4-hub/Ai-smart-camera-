@@ -1,0 +1,8 @@
+{
+  "name": "camera.ai@HH",
+  "description": "AI-powered camera and image enhancement app featuring real-time CameraX capture, remote neural enhancement, deblurring, denoising, face restoration, and 4K super-resolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
